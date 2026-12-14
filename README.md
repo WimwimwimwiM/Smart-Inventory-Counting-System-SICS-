@@ -13,6 +13,8 @@ Manual counting of small mechanical and electronic components in manufacturing a
 * **Custom Hardware (Rev 1.0 → Rev 2.0):** Evolved from a modular prototype (Rev 1.0) into a single-board, commercial-ready PCB (Rev 2.0) optimized for SMT mass production.
 * **Deterministic Firmware:** Low-level bare-metal C firmware ensuring fast sampling, stable serial framing, and minimal memory footprint.
 * **Standalone HMI & Local Storage:** Touchscreen interface with local SQLite database, microSD CSV logging, automated PDF/CSV report generation, and cloud/server synchronization.
+* <img width="885" height="726" alt="Screenshot 2026-09-06 114540" src="https://github.com/user-attachments/assets/559f232d-c1b6-4332-b349-706b025d22b9" />
+
 
 ---
 
@@ -22,6 +24,8 @@ Manual counting of small mechanical and electronic components in manufacturing a
 * **Architecture:** Raspberry Pi 4 (High-level UI & Database) + Arduino Nano (Sensor Acquisition) via UART.
 * **Enclosure:** Custom 2 mm SUS304 stainless steel housing with EMI/RFI grounding considerations and 7-inch touchscreen LCD.
 * **Power:** Dual-cell Li-ion battery pack with 5V Type-C UPS module and voltage-divider battery level sensing.
+* <img width="752" height="632" alt="REV1 0" src="https://github.com/user-attachments/assets/a2daa4b3-451c-4908-8d4f-c8e0d5c5b5db" />
+
 
 ### Revision 2.0 (Commercial-Grade Board — *In Development*)
 * **Architecture:** Consolidated onto a single custom PCB centered around **ESP32-S3-WROOM-1** (and STM32F103C8Tx coprocessing) to significantly reduce BOM cost for commercial deployment.
@@ -30,6 +34,8 @@ Manual counting of small mechanical and electronic components in manufacturing a
   * Integrated battery charging and power management (`MCP73871`, `DW01A`, `MT3608`, `TLV62569`).
   * Onboard microSD card slot for offline CSV data logging and direct touchscreen interface (`J5`).
   * Designed for DFM (Design for Manufacturing) with complete **Gerber, BOM, and CPL** packages for JLCPCB SMT assembly.
+  * <img width="1656" height="872" alt="SICS_PCB" src="https://github.com/user-attachments/assets/ec1d2ff7-9684-4589-aa07-7a04907928c2" />
+
 
 ---
 
