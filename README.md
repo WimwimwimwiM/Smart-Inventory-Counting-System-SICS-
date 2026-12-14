@@ -36,7 +36,7 @@ Manual counting of small mechanical and electronic components in manufacturing a
 ## 🛠️ Tech Stack
 
 * **Hardware & PCB Design:** KiCad, EasyEDA, JLCPCB SMT Assembly (LCSC Components)
-* **Embedded Firmware:** Bare-Metal C, STM32 / ESP32-S3, UART (9-byte custom serial framing), SPI, I2C, GPIO, Timers/Interrupts
+* **Embedded Firmware:** Bare-Metal C, STM32 / ESP32-S3, UART (9-byte custom serial framing),GPIO, Timers/Interrupts
 * **High-Level Software:** Python 3.13, SQLite, Nuitka (Standalone Executable Compilation)
 * **Mechanical & Enclosure:** SolidWorks, 3D Printing (Bambu Lab), Sheet Metal Fabrication (SUS304)
 
