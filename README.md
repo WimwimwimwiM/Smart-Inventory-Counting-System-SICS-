@@ -19,7 +19,7 @@ Manual counting of small mechanical and electronic components in manufacturing a
 ## 🏗️ System Architecture & Hardware Revisions
 
 ### Revision 1.0 (Functional Prototype)
-* **Architecture:** Raspberry Pi 4 (High-level UI & Database) + Arduino Nano / STM32 (Sensor Acquisition) via UART.
+* **Architecture:** Raspberry Pi 4 (High-level UI & Database) + Arduino Nano (Sensor Acquisition) via UART.
 * **Enclosure:** Custom 2 mm SUS304 stainless steel housing with EMI/RFI grounding considerations and 7-inch touchscreen LCD.
 * **Power:** Dual-cell Li-ion battery pack with 5V Type-C UPS module and voltage-divider battery level sensing.
 
